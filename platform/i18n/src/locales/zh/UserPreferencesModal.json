@@ -1,6 +1,9 @@
 {
   "Cancel": "取消",
+  "No hotkeys found": "本应用未配置快捷键。可在应用的 app-config.js 文件中配置快捷键。",
   "Reset to defaults": "返回默认",
+  "ResetDefaultMessage": "已成功重置为默认设置。<br /> 必须点击<strong>保存</strong>才能生效。",
   "Save": "保存",
+  "SaveMessage": "偏好设置已保存",
   "User preferences": "用户偏好"
 }

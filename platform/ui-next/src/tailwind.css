@@ -211,7 +211,10 @@
 
 @layer base {
   html {
-    font-family: 'Inter', sans-serif;
+    /* Inter 仅含拉丁字形；中文回退到各平台默认 CJK 字体，避免豆腐块。
+       Windows: 微软雅黑；macOS: 苹方；Linux/信创(麒麟/UOS): Noto Sans CJK / 文泉驿 */
+    font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC',
+      'Source Han Sans SC', 'WenQuanYi Micro Hei', sans-serif;
   }
 
   body {

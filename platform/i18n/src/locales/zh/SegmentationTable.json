@@ -1,0 +1,18 @@
+{
+  "Active": "活动",
+  "Add new segmentation": "新建分割",
+  "Add segment": "添加分段",
+  "Add segmentation": "添加分割",
+  "Delete": "删除",
+  "Display inactive segmentations": "显示非活动分割",
+  "Download DICOM RTSTRUCT": "下载 DICOM RTSTRUCT",
+  "Download DICOM SEG": "下载 DICOM SEG",
+  "Export DICOM SEG": "导出 DICOM SEG",
+  "Fill": "填充",
+  "Inactive segmentations": "非活动分割",
+  "Opacity": "不透明度",
+  "Outline": "轮廓",
+  "Rename": "重命名",
+  "Segmentation": "分割",
+  "Size": "大小"
+}

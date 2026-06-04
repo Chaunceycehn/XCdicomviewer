@@ -15,6 +15,12 @@ const detectionOptions = {
   caches: ['localStorage', 'cookie'],
   excludeCacheFor: ['cimode'], // languages to not persist (cookie, localStorage)
 
+  // languages to preload, in addition to fallbackLng
+  preload: ['en-US', 'zh'],
+
+  // supported languages (zh = Chinese Simplified for our product)
+  supportedLngs: ['en-US', 'zh'],
+
   // optional htmlTag with lang attribute, the default is:
   htmlTag: document.documentElement,
 };

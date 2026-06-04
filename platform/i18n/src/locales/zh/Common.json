@@ -1,9 +1,14 @@
 {
+  "Back to": "返回{{location}}",
+  "Close": "关闭",
   "Image": "图像",
+  "LOAD": "加载",
   "Layout": "显示窗口",
   "Measurements": "测量值",
   "More": "更多",
   "Next": "下一个",
+  "No": "否",
+  "NoStudyDate": "无检查日期",
   "Play": "播放",
   "Previous": "上一个",
   "Reset": "复原",
@@ -11,5 +16,7 @@
   "Series": "序列",
   "Show": "显示",
   "Stop": "停止",
-  "StudyDate": "时间"
+  "StudyDate": "时间",
+  "Yes": "是",
+  "mm": "mm"
 }

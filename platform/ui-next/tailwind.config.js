@@ -10,7 +10,16 @@ module.exports = {
   prefix: '',
   theme: {
     fontFamily: {
-      inter: ['Inter', 'sans-serif'],
+      // CJK 回退，避免中文豆腐块（Windows/macOS/Linux/信创）
+      inter: [
+        'Inter',
+        'PingFang SC',
+        'Microsoft YaHei',
+        'Noto Sans CJK SC',
+        'Source Han Sans SC',
+        'WenQuanYi Micro Hei',
+        'sans-serif',
+      ],
     },
     fontSize: {
       xxs: '0.625rem', // 10px

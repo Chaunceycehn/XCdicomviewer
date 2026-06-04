@@ -14,7 +14,16 @@ module.exports = {
       xl: '1280px',
     },
     fontFamily: {
-      inter: ['Inter', 'sans-serif'],
+      // CJK 回退，避免中文豆腐块（Windows/macOS/Linux/信创）
+      inter: [
+        'Inter',
+        'PingFang SC',
+        'Microsoft YaHei',
+        'Noto Sans CJK SC',
+        'Source Han Sans SC',
+        'WenQuanYi Micro Hei',
+        'sans-serif',
+      ],
     },
     colors: {
       overlay: 'rgba(0, 0, 0, 0.8)',
