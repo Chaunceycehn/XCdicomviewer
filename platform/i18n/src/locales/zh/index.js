@@ -7,6 +7,7 @@ import DatePicker from './DatePicker.json';
 import ErrorBoundary from './ErrorBoundary.json';
 import Header from './Header.json';
 import HotkeysValidators from './HotkeysValidators.json';
+import InvestigationalUseDialog from './InvestigationalUseDialog.json';
 import MeasurementTable from './MeasurementTable.json';
 import Messages from './Messages.json';
 import Modes from './Modes.json';
@@ -41,6 +42,7 @@ export default {
     ErrorBoundary,
     Header,
     HotkeysValidators,
+    InvestigationalUseDialog,
     MeasurementTable,
     Messages,
     Modes,
